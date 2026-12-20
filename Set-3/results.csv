@@ -1,0 +1,8 @@
+Metric,Python,SQL,Reconciliation,SQL engine
+Category revenue,"[('Clothing', 2900), ('Electronics', 3200), ('Grocery', 900)]","[('Clothing', 2900), ('Electronics', 3200), ('Grocery', 900)]",MATCH,SQLite local check
+Top customers,"[('Neha', 3500), ('Asha', 2100), ('Ravi', 900)]","[('Neha', 3500), ('Asha', 2100), ('Ravi', 900)]",MATCH,SQLite local check
+Order partition,"[(1, 'High'), (2, 'Low'), (3, 'Low'), (4, 'High'), (5, 'Low'), (6, 'Low'), (7, 'High')]","[(1, 'High'), (2, 'Low'), (3, 'Low'), (4, 'High'), (5, 'Low'), (6, 'Low'), (7, 'High')]",MATCH,SQLite local check
+Monthly sales,"[('2026-01', 1700), ('2026-02', 3300), ('2026-03', 2000)]","[('2026-01', 1700), ('2026-02', 3300), ('2026-03', 2000)]",MATCH,SQLite local check
+Repeat customers,"[('Asha', 2), ('Neha', 2), ('Ravi', 2)]","[('Asha', 2), ('Neha', 2), ('Ravi', 2)]",MATCH,SQLite local check
+Average basket,"[(1000,)]","[(1000.0,)]",MATCH,SQLite local check
+Region city counts,"[('North', 'Delhi', 2), ('North', 'Jaipur', 1), ('South', 'Chennai', 2), ('South', 'Madurai', 2)]","[('North', 'Delhi', 2), ('North', 'Jaipur', 1), ('South', 'Chennai', 2), ('South', 'Madurai', 2)]",MATCH,SQLite local check
